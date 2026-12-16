@@ -21,4 +21,4 @@ Firmware downloads for the **Waveshare ESP32-S3-Touch-AMOLED-1.75C** and the Ink
 
 ## Feedback and board requests
 
-[Share feedback or suggest a board](https://github.com/yun0st/inkeye-releases/issues/1). Please include the exact board model. A Boosty subscription is not required.
+[Share feedback or suggest a board](https://github.com/yun0st/inkeye-releases/issues/1). Please include the exact board model.
